@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Data files
+data/
+*.csv
+*.xlsx
+*.xls
+*.docx
+
+# Model files (büyük dosyalar - GitHub'a yüklemeyin)
+best_models/
+*.pkl
+*.safetensors
+*.bin
+*.h5
+*.pt
+*.pth
+
+# Logs
+*.log
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# MySQL
+*.sql
+
+# Temporary files
+*.tmp
+*.temp
+
+# Training outputs
+training_output.log
+convbert_training.log
+transformer_training.log
+
+# Large text files
+DONE_ayrilmis_text/
+*.TXT
+
+# Video files
+*.mp4
+
