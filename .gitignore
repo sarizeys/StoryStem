@@ -12,6 +12,9 @@ venv/
 env/
 ENV/
 
+# Keep requirements.txt for deployment
+!requirements.txt
+
 # Streamlit
 .streamlit/
 
